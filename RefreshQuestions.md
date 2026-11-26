@@ -11,3 +11,12 @@ Ex: after failed attempts, attacker accessed system
 
 
 https://github.com/abhinavkakku/Cyber_Security_Interview_Questions
+
+
+### Symmetric vs Asymmetric Cryptography
+Symmetry - same key used to encrypt and decrypt data
+Asymmetry - different key used to encrypt and decrypt
+
+examples
+- 7 zip encrypted files uses same key to encrypt and decrypt - AES encryption
+- RSA uses public key to encrypt and private key to decrypt
