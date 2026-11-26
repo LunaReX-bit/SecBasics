@@ -20,3 +20,17 @@ Asymmetry - different key used to encrypt and decrypt
 Examples
 - 7 zip encrypted files uses same key to encrypt and decrypt - AES encryption
 - RSA uses public key to encrypt and private key to decrypt
+
+<br>
+
+#### Cyber Kill Chain
+kill chain means steps of events attacker uses to compromise the system that defender or security team uses it to break that chain at any stage as early as possible
+
+Real Wolves Don't Eat In Cold Areas  
+- Reconnaissance/ recon - data harvest or data collection
+- Weaponization - Creating the malware
+- Deliver - Delivering that malware to end user machine
+- Exploit - Using existing vulnerability when user clicks link (that triggers) runs malicious code
+- Installation - malware running that opens backdoor
+- Command and Control C2 - network communication from victims machine to attackers; remote access
+- Actions on Objectives - Attacker steals company data
