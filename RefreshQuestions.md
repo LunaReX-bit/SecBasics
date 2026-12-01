@@ -34,3 +34,18 @@ Real Wolves Don't Eat In Cold Areas
 - Installation - malware running that opens backdoor
 - Command and Control C2 - network communication from victims machine to attackers; remote access
 - Actions on Objectives - Attacker steals company data
+
+<br>
+
+#### Encryption vs encoding vs hashing vs salting
+Encryption - To protect the data from unauthorized parties i.e. for confidentiality / secrecy purposes.
+Where raw plain data is changed to cipher text with a key and can be changed to original form by using the same key
+2 way process for data protection
+
+Encoding - 2 way process and can get original data out of encoded data without key. It's main purpose if for storing, transmitting and receiver understanding. It's for format not secrecy.
+
+Hashing - is mainly for integrity purposes, password protection . I way process. You cannot get original data from hashed conetnt.
+
+Salting - Salting means adding a random value to the input before hashing it, so the same input doesn't always produce the same hash.
+User A: hash(salt_A + "Summer2026")
+User B: hash(salt_B + "Summer2026")
