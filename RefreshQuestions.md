@@ -49,3 +49,16 @@ Hashing - is mainly for integrity purposes, password protection . I way process.
 Salting - Salting means adding a random value to the input before hashing it, so the same input doesn't always produce the same hash.
 User A: hash(salt_A + "Summer2026")
 User B: hash(salt_B + "Summer2026")
+
+
+#### Vulnerability vs threat vs exploit vs impact vs risk  
+Vulnerability - loophole or weakness in resources (system or human)
+
+Threat - danger, that can cause harm
+
+Exploit - method or command, or code used to attack by taking advantage of vulnerability 
+
+Impact - amount of damage done
+
+Risk - Likelihood or probablity that threat expolit vulnerbilty and that can cause damage
+
